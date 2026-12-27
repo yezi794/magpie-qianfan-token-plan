@@ -1,0 +1,50 @@
+{
+  "name": "magpie-qianfan-token-plan",
+  "version": "0.1.0",
+  "description": "Unofficial Magpie / OpenCode provider plugin for Baidu Qianfan Token Plan (百度千帆 Token Plan 个人版): pasted console cookie sign-in, dedicated API key for the OpenAI-compatible Token Plan endpoint, a live model list and a plan credit balance card.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "baidu",
+    "qianfan",
+    "token-plan",
+    "ernie",
+    "provider"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yezi794/magpie-qianfan-token-plan.git"
+  },
+  "homepage": "https://github.com/yezi794/magpie-qianfan-token-plan#readme",
+  "bugs": {
+    "url": "https://github.com/yezi794/magpie-qianfan-token-plan/issues"
+  },
+  "magpie": {
+    "name": "百度千帆 Token Plan",
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjM0I4MkY2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMUQ0RUQ4Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9InVybCgjZykiLz48cGF0aCBkPSJNMTQgNDQgTDUwIDE4IEw0MCA1MCBMMzEgMzggWiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0zMSAzOCBMNTAgMTggTDI3IDMzIFoiIGZpbGw9IiNCRkRCRkUiLz48L3N2Zz4=",
+    "maxConcurrency": 4,
+    "summary": {
+      "zh": "非官方百度千帆 Token Plan（个人版）供应商插件：粘贴控制台 Cookie 即可自动取得专属 API Key、实时拉取可用模型并展示套餐积分余额卡片；也可只粘贴专属 API Key。仅供个人自用，账号风险自负。",
+      "en": "Unofficial Baidu Qianfan Token Plan (personal) provider: paste the console cookie to pick up the dedicated API key, live model list and a credit balance card; API-key-only sign-in is also offered. Personal use only; account risk is your own."
+    }
+  },
+  "author": "yezi794 (https://github.com/yezi794)"
+}
