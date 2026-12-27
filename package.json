@@ -1,5 +1,5 @@
 {
-  "name": "magpie-qianfan-token-plan",
+  "name": "@yezi794/magpie-qianfan-token-plan",
   "version": "0.1.0",
   "description": "Unofficial Magpie / OpenCode provider plugin for Baidu Qianfan Token Plan (百度千帆 Token Plan 个人版): pasted console cookie sign-in, dedicated API key for the OpenAI-compatible Token Plan endpoint, a live model list and a plan credit balance card.",
   "type": "module",
